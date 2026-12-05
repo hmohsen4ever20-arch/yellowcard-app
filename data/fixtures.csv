@@ -1,13 +1,5 @@
 Div,Date,HomeTeam,AwayTeam,Referee,B365H,B365A
-D1,04/12/2026,Bayern Munich,Paderborn,,1.14,13.0
-F1,04/12/2026,Toulouse,Paris SG,,6.25,1.42
-I1,04/12/2026,Bologna,Roma,,5.0,1.7
-N1,04/12/2026,Telstar,Groningen,,3.1,2.15
-P1,04/12/2026,Sp Lisbon,Maritimo,,1.14,17.0
-SP1,04/12/2026,Alaves,Espanol,,1.95,4.1
-T1,04/12/2026,Galatasaray,Rizespor,,1.37,6.25
 D1,05/12/2026,Augsburg,FC Koln,,2.0,3.3
-D1,05/12/2026,Augsburg,Cologne,,0,0
 D1,05/12/2026,Ein Frankfurt,Werder Bremen,,2.0,3.3
 D1,05/12/2026,Freiburg,Hoffenheim,,1.85,3.9
 D1,05/12/2026,Leverkusen,M'gladbach,,1.29,7.5
@@ -37,12 +29,10 @@ P1,05/12/2026,Santa Clara,Porto,,7.5,1.42
 P1,05/12/2026,Sp Braga,Arouca,,1.53,6.0
 SP1,05/12/2026,Barcelona,Celta,,1.13,15.0
 SP1,05/12/2026,Santander,La Coruna,,2.35,2.8
-SP1,05/12/2026,Santander,Deportivo,,0,0
 SP1,05/12/2026,Vallecano,Levante,,1.75,4.5
 SP1,05/12/2026,Villarreal,Sociedad,,1.75,3.9
 T1,05/12/2026,Amedspor,Alanyaspor,,1.46,5.75
 T1,05/12/2026,Buyuksehyr,Fenerbahce,,3.6,1.81
-T1,05/12/2026,Istanbul BB,Fenerbahce,,0,0
 T1,05/12/2026,Konyaspor,Gaziantep,,1.79,3.9
 D1,06/12/2026,Elversberg,Stuttgart,,3.6,1.83
 D1,06/12/2026,Schalke 04,Dortmund,,5.0,1.62
