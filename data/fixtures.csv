@@ -1,17 +1,82 @@
 Div,Date,HomeTeam,AwayTeam,Referee,B365H,B365A
-D1,11/12/2026,Hamburg,Schalke 04,,0,0
-F1,11/12/2026,Auxerre,Toulouse,,0,0
-I1,11/12/2026,Udinese,Frosinone,,0,0
-P1,11/12/2026,Academico Viseu,Arouca,,0,0
-SP1,11/12/2026,Elche,Sevilla,,0,0
-T1,11/12/2026,Corum,Amedspor,,0,0
-E0,12/12/2026,Fulham,Brentford,,0,0
-E0,12/12/2026,Ipswich,Newcastle,,0,0
-E0,12/12/2026,Liverpool,Leeds,,0,0
-E0,12/12/2026,Man City,Chelsea,,0,0
-G1,12/12/2026,Iraklis,Aris,,0,0
-G1,12/12/2026,Kalamata,Panetolikos,,0,0
-G1,12/12/2026,Levadeiakos,Asteras Tripolis,,0,0
-N1,12/12/2026,Heerenveen,Go Ahead Eagles,,0,0
-N1,12/12/2026,Utrecht,For Sittard,,0,0
-N1,12/12/2026,Zwolle,Excelsior,,0,0
+D1,11/12/2026,Hamburg,Schalke 04,,2.2,3.2
+F1,11/12/2026,Auxerre,Toulouse,,4.2,1.85
+I1,11/12/2026,Udinese,Frosinone,,3.0,2.2
+P1,11/12/2026,Academico Viseu,Arouca,,2.7,2.45
+SP1,11/12/2026,Elche,Sevilla,,4.0,1.91
+T1,11/12/2026,Corum,Amedspor,,2.35,2.65
+D1,12/12/2026,Dortmund,Augsburg,,1.53,5.25
+D1,12/12/2026,FC Koln,RB Leipzig,,3.75,1.85
+D1,12/12/2026,M'gladbach,Ein Frankfurt,,3.0,2.15
+D1,12/12/2026,Paderborn,Elversberg,,2.3,2.88
+D1,12/12/2026,Stuttgart,Union Berlin,,1.4,7.0
+E0,12/12/2026,Fulham,Brentford,C Kavanagh,3.1,2.25
+E0,12/12/2026,Ipswich,Newcastle,P Bankes,3.75,1.95
+E0,12/12/2026,Liverpool,Leeds,S Attwell,1.85,4.1
+E0,12/12/2026,Man City,Chelsea,S Barrott,1.62,4.75
+F1,12/12/2026,Angers,Strasbourg,,3.9,1.91
+F1,12/12/2026,Brest,Troyes,,1.75,4.5
+F1,12/12/2026,Le Havre,Le Mans,,2.8,2.55
+F1,12/12/2026,Nice,Lens,,2.3,2.88
+F1,12/12/2026,Paris SG,Paris FC,,1.42,7.0
+G1,12/12/2026,Iraklis,Aris,,3.5,2.05
+G1,12/12/2026,Kalamata,Panetolikos,,1.86,4.2
+G1,12/12/2026,Levadeiakos,Asteras Tripolis,,2.2,3.4
+I1,12/12/2026,Cagliari,Venezia,,2.7,2.8
+I1,12/12/2026,Como,Bologna,,1.57,6.0
+I1,12/12/2026,Lecce,Sassuolo,,2.6,2.7
+N1,12/12/2026,Heerenveen,Go Ahead Eagles,,1.7,4.5
+N1,12/12/2026,Utrecht,For Sittard,,1.7,4.75
+N1,12/12/2026,Zwolle,Excelsior,,2.5,2.88
+P1,12/12/2026,Estoril,Santa Clara,,2.75,2.45
+P1,12/12/2026,Gil Vicente,Sp Lisbon,,4.75,1.66
+P1,12/12/2026,Maritimo,Rio Ave,,2.0,3.6
+SP1,12/12/2026,Betis,Santander,,1.42,6.25
+SP1,12/12/2026,Levante,Alaves,,2.63,2.63
+SP1,12/12/2026,Malaga,Barcelona,,17.0,1.11
+SP1,12/12/2026,Villarreal,Vallecano,,1.65,5.0
+T1,12/12/2026,Alanyaspor,Samsunspor,,2.25,2.8
+T1,12/12/2026,Erzurumspor,Kasimpasa,,2.33,2.8
+T1,12/12/2026,Eyupspor,Galatasaray,,17.0,1.1
+D1,13/12/2026,Hoffenheim,Bayern Munich,,4.0,1.75
+D1,13/12/2026,Mainz,Freiburg,,2.35,2.9
+D1,13/12/2026,Werder Bremen,Leverkusen,,3.8,1.8
+E0,13/12/2026,Arsenal,Bournemouth,A Madley,1.57,6.0
+E0,13/12/2026,Brighton,Everton,D England,1.7,5.0
+E0,13/12/2026,Coventry,Aston Villa,J Gillett,3.75,1.95
+E0,13/12/2026,Crystal Palace,Man United,S Hooper,3.1,2.15
+E0,13/12/2026,Sunderland,Nott'm Forest,R Jones,3.8,2.15
+F1,13/12/2026,Lorient,Lille,,3.0,2.5
+F1,13/12/2026,Lyon,Marseille,,2.15,3.1
+F1,13/12/2026,Rennes,Monaco,,2.35,2.9
+G1,13/12/2026,AEK,Volos NFC,,1.1,17.0
+G1,13/12/2026,Atromitos,Olympiakos,,8.5,1.37
+G1,13/12/2026,PAOK,Panathinaikos,,2.87,2.3
+I1,13/12/2026,Inter,Torino,,1.25,11.0
+I1,13/12/2026,Lazio,Roma,,3.6,2.0
+I1,13/12/2026,Napoli,Milan,,2.25,3.2
+I1,13/12/2026,Parma,Fiorentina,,5.75,1.57
+N1,13/12/2026,AZ Alkmaar,Nijmegen,,1.62,4.75
+N1,13/12/2026,Ajax,Cambuur,,1.38,7.0
+N1,13/12/2026,Groningen,Feyenoord,,3.5,1.95
+N1,13/12/2026,PSV Eindhoven,Telstar,,1.13,19.0
+N1,13/12/2026,Willem II,Den Haag,,2.75,2.5
+P1,13/12/2026,Casa Pia,Nacional,,2.15,3.25
+P1,13/12/2026,Guimaraes,Alverca,,1.9,3.9
+P1,13/12/2026,Moreirense,Famalicao,,3.5,2.2
+P1,13/12/2026,Porto,Estrela,,1.14,17.0
+SP1,13/12/2026,Ath Madrid,Valencia,,1.3,10.0
+SP1,13/12/2026,La Coruna,Ath Bilbao,,3.4,2.15
+SP1,13/12/2026,Real Madrid,Osasuna,,1.13,17.0
+SP1,13/12/2026,Sociedad,Getafe,,1.55,6.0
+T1,13/12/2026,Fenerbahce,Trabzonspor,,1.69,4.0
+T1,13/12/2026,Goztep,Konyaspor,,1.81,3.9
+T1,13/12/2026,Kocaelispor,Genclerbirligi,,1.69,4.33
+T1,13/12/2026,Rizespor,Buyuksehyr,,2.1,2.87
+E0,14/12/2026,Hull,Tottenham,T Harrington,4.75,1.73
+G1,14/12/2026,Kifisia,OFI Crete,,2.2,3.2
+I1,14/12/2026,Atalanta,Genoa,,1.75,4.5
+I1,14/12/2026,Juventus,Monza,,1.42,8.0
+P1,14/12/2026,Benfica,Sp Braga,,1.42,7.0
+SP1,14/12/2026,Espanol,Celta,,2.6,2.8
+T1,14/12/2026,Gaziantep,Besiktas,,6.0,1.45
