@@ -1,13 +1,18 @@
 Div,Date,HomeTeam,AwayTeam,Referee,B365H,B365A
-G1,23/12/2026,Olympiakos,AEK,B Toner,1.81,4.2
-E0,26/12/2026,Aston Villa,Leeds,,0,0
-E0,26/12/2026,Everton,Sunderland,,0,0
-E0,26/12/2026,Fulham,Brighton,,0,0
-E0,26/12/2026,Hull,Liverpool,,0,0
-E0,26/12/2026,Ipswich,Brentford,,0,0
-E0,26/12/2026,Newcastle,Man City,,0,0
-E0,26/12/2026,Tottenham,Bournemouth,,0,0
-P1,27/12/2026,Santa Clara,Estrela,,0,0
+E0,26/12/2026,Aston Villa,Leeds,R Jones,2.15,3.25
+E0,26/12/2026,Everton,Sunderland,T Harrington,1.85,4.33
+E0,26/12/2026,Fulham,Brighton,T Kirk,3.9,1.91
+E0,26/12/2026,Hull,Liverpool,D England,5.5,1.57
+E0,26/12/2026,Ipswich,Brentford,C Pawson,4.75,1.65
+E0,26/12/2026,Newcastle,Man City,S Attwell,3.9,1.85
+E0,26/12/2026,Tottenham,Bournemouth,S Barrott,2.25,3.0
+E0,27/12/2026,Coventry,Chelsea,F Hallam,4.5,1.65
+E0,27/12/2026,Crystal Palace,Arsenal,P Tierney,7.0,1.44
+E0,27/12/2026,Man United,Nott'm Forest,A Madley,1.95,3.6
+P1,27/12/2026,Santa Clara,Estrela,,1.9,3.9
+P1,28/12/2026,Gil Vicente,Arouca,,2.0,3.6
+P1,28/12/2026,Maritimo,Sp Braga,,5.0,1.61
+P1,28/12/2026,Porto,Nacional,,1.08,19.0
 F1,02/01/2027,Brest,Marseille,,0,0
 F1,02/01/2027,Lorient,Auxerre,,0,0
 F1,02/01/2027,Monaco,Nice,,0,0
